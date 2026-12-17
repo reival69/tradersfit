@@ -1,2 +1,0 @@
-﻿Fecha;Hora entrada (España);Sesión;Activo;Dirección (Largo/Corto);Setup;Marco temporal;Precio entrada;Stop loss;Take profit;Lotes;Riesgo (€);Riesgo (% cuenta);Hora salida;Precio salida;Resultado (€);Resultado (R);¿Había noticia? (S/N);¿Respeté el plan? (S/N);Emoción antes;Emoción después;Captura (enlace);Lección aprendida
-2026-12-15;09:20;Londres;XAU/USD;Corto;Ruptura del rango asiático;M15;3705,50;3711,50;3693,50;0,08;50;1;11:05;3693,50;100;2;N;S;Tranquilo;Satisfecho;;EJEMPLO: borra esta fila. Esperé el cierre de vela y respeté el stop.
